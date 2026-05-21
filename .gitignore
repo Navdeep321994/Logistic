@@ -1,0 +1,51 @@
+# Dependency folders
+node_modules/
+web/node_modules/
+backend/node_modules/
+mobile/node_modules/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+
+# Build outputs
+.next/
+out/
+build/
+dist/
+web/build/
+backend/dist/
+mobile/dist/
+
+# OS/System files
+.DS_Store
+Thumbs.db
+*.pem
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Mobile / Expo files
+.expo/
+mobile/.expo/
+*.jks
+*.p8
+*.apk
+*.aab
+
+# Temp / PDF uploads
+backend/uploads/documents/*.pdf
+backend/uploads/documents/rate-confirm-*.pdf
+backend/uploads/documents/bol-*.pdf
+backend/uploads/documents/invoice-*.pdf
+uploads/
